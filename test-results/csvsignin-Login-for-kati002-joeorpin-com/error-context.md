@@ -1,0 +1,437 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - link "Skip to Main Content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - navigation "Sitewide" [ref=e5]:
+      - list "Site Sections" [ref=e7]:
+        - listitem [ref=e8]:
+          - link "AMC Theatres Home Page" [ref=e9] [cursor=pointer]:
+            - /url: /
+            - img "AMC Theatres Home Page" [ref=e10]
+        - listitem [ref=e12]:
+          - link "See a Movie" [ref=e13] [cursor=pointer]:
+            - /url: /movies
+          - button "See a Movie Quick Links" [ref=e14]
+        - listitem [ref=e15]:
+          - link "Find a Theatre" [ref=e16] [cursor=pointer]:
+            - /url: /movie-theatres
+          - button "Find a Theatre Quick Links" [ref=e17]
+        - listitem [ref=e18]:
+          - link "Food & Drinks" [ref=e19] [cursor=pointer]:
+            - /url: /food-and-drink
+          - button "Food & Drinks Quick Links" [ref=e20]
+        - listitem [ref=e21]:
+          - button "More" [ref=e22] [cursor=pointer]:
+            - text: More
+            - img [ref=e23]
+        - listitem "Search" [ref=e25]:
+          - search [ref=e26]:
+            - textbox "Search" [ref=e27]
+            - button "Search AMCTheatres.com" [disabled] [ref=e28] [cursor=pointer]:
+              - img "Search AMCTheatres.com" [ref=e29]
+        - listitem [ref=e31]:
+          - link "Showtimes" [ref=e32] [cursor=pointer]:
+            - /url: /showtimes
+            - generic [ref=e33]:
+              - img [ref=e34]
+              - generic [ref=e36]: Showtimes
+        - listitem [ref=e37]:
+          - button "Joe" [ref=e38] [cursor=pointer]:
+            - img [ref=e39]
+            - text: Joe
+            - img [ref=e42]
+      - list "Promoted Links" [ref=e45]:
+        - listitem [ref=e46]:
+          - generic [ref=e47]:
+            - generic [ref=e48]: Your Theatre
+            - generic [ref=e49]:
+              - img [ref=e50]
+              - button "QA Lab Theatre 0905 - Click to change your theatre." [ref=e53] [cursor=pointer]:
+                - text: QA Lab Theatre 0905
+                - generic [ref=e54]: "- Click to change your theatre."
+            - link "Get Tickets" [ref=e55] [cursor=pointer]:
+              - /url: /showtimes
+              - text: Get Tickets
+              - img [ref=e56]
+        - listitem [ref=e58]:
+          - link "Merchandise" [ref=e59] [cursor=pointer]:
+            - /url: https://amctheatresshop.com/?utm_medium=website&utm_source=amc&utm_campaign=merchandise&utm_term=global_nav&utm_uid=merch
+        - listitem [ref=e60]:
+          - link "Gift Cards" [ref=e61] [cursor=pointer]:
+            - /url: /gift-cards
+        - listitem [ref=e62]:
+          - link "Offers" [ref=e63] [cursor=pointer]:
+            - /url: /offers
+        - listitem [ref=e64]:
+          - link "Discounts" [ref=e65] [cursor=pointer]:
+            - /url: /discounts
+        - listitem [ref=e66]:
+          - link "On Demand" [ref=e67] [cursor=pointer]:
+            - /url: /on-demand
+  - generic [ref=e69]:
+    - heading "My AMC" [level=1] [ref=e70]
+    - navigation "My AMC" [ref=e71]:
+      - link "Tickets" [ref=e72] [cursor=pointer]:
+        - /url: /my-amc/tickets
+      - link "Points & Rewards" [ref=e73] [cursor=pointer]:
+        - /url: /my-amc/rewards
+      - link "AMC Stubs Benefits" [ref=e74] [cursor=pointer]:
+        - /url: /my-amc
+      - link "Profile" [ref=e75] [cursor=pointer]:
+        - /url: /my-amc/profile
+      - link "Wallet" [ref=e76] [cursor=pointer]:
+        - /url: /my-amc/wallet
+      - link "Order History" [ref=e77] [cursor=pointer]:
+        - /url: /my-amc/history
+      - link "Movie Reminders" [ref=e78] [cursor=pointer]:
+        - /url: /my-amc/reminders
+      - link "On Demand" [ref=e79] [cursor=pointer]:
+        - /url: /my-amc/on-demand/library
+  - main [ref=e81]:
+    - generic [ref=e85]:
+      - generic [ref=e87]:
+        - heading "Your AMC Stubs Card" [level=1] [ref=e88]
+        - generic [ref=e90]:
+          - img
+          - img "Loyalty Card QR Code" [ref=e92]
+          - generic [ref=e93]: Joe PrimeGo
+          - generic [ref=e94]: "1101000309255459"
+          - heading "Add To Wallet" [level=2] [ref=e95]
+        - generic [ref=e96]:
+          - generic [ref=e97]: "Member Since: Dec 12, 2025"
+          - paragraph [ref=e98]: Thank you for being a valued AMC Stubs member.
+      - generic [ref=e99]:
+        - generic [ref=e101]:
+          - heading "Membership Benefits" [level=1] [ref=e102]
+          - generic [ref=e103]:
+            - generic [ref=e104]:
+              - img "Discount Tuesdays Ticket Savings" [ref=e105]
+              - generic [ref=e106]:
+                - term [ref=e107]: Discount Tuesdays Ticket Savings
+                - definition [ref=e108]:
+                  - generic [ref=e109]: Unlocked
+                  - img [ref=e110]
+            - generic [ref=e112]:
+              - img "$5 Reward For Every 5,000 Points" [ref=e113]
+              - generic [ref=e114]:
+                - term [ref=e115]: $5 Reward For Every 5,000 Points
+                - definition [ref=e116]:
+                  - generic [ref=e117]: Unlocked
+                  - img [ref=e118]
+            - generic [ref=e120]:
+              - img "Free Popcorn Birthday Gift" [ref=e121]
+              - generic [ref=e122]:
+                - term [ref=e123]: Free Popcorn Birthday Gift
+                - definition [ref=e124]:
+                  - generic [ref=e125]: Unlocked
+                  - img [ref=e126]
+            - generic [ref=e128]:
+              - img "Free Large Popcorn Refill" [ref=e129]
+              - generic [ref=e130]:
+                - term [ref=e131]: Free Large Popcorn Refill
+                - definition [ref=e132]:
+                  - generic [ref=e133]: Unlocked
+                  - img [ref=e134]
+            - generic [ref=e136]:
+              - img "Spend Rewards on Food & Drinks" [ref=e137]
+              - generic [ref=e138]:
+                - term [ref=e139]: Spend Rewards on Food & Drinks
+                - definition [ref=e140]:
+                  - generic [ref=e141]: Unlocked
+                  - img [ref=e142]
+            - generic [ref=e144]:
+              - img "Earn Rewards 5X Faster" [ref=e146]
+              - generic [ref=e147]:
+                - term [ref=e148]:
+                  - text: Earn Rewards 5X Faster
+                  - paragraph [ref=e150]: 100 points per $1 spent
+                - definition [ref=e151]:
+                  - generic [ref=e152]: Locked
+                  - img [ref=e153]
+            - generic [ref=e156]:
+              - img "Waived Online Ticket Fees" [ref=e158]
+              - generic [ref=e159]:
+                - term [ref=e160]: Waived Online Ticket Fees
+                - definition [ref=e161]:
+                  - generic [ref=e162]: Locked
+                  - img [ref=e163]
+            - generic [ref=e166]:
+              - img "Spend Rewards on Tickets" [ref=e168]
+              - generic [ref=e169]:
+                - term [ref=e170]: Spend Rewards on Tickets
+                - definition [ref=e171]:
+                  - generic [ref=e172]: Locked
+                  - img [ref=e173]
+            - generic [ref=e176]:
+              - generic [ref=e177]:
+                - term [ref=e178]: Premiere Upgrade
+                - definition [ref=e179]: Unlock this benefit and more with AMC Stubs Premiere!
+                - definition [ref=e180]: $17.99+tax/year
+              - link "Upgrade" [ref=e181] [cursor=pointer]:
+                - /url: /sign-up/premiere
+        - generic [ref=e182]:
+          - img "AMC Stubs A-List" [ref=e184]
+          - generic [ref=e185]:
+            - heading "See Up to 4 Movies Every Week" [level=1] [ref=e186]
+            - paragraph [ref=e187]:
+              - text: Make FREE movie reservations online for any format, including IMAX®, Dolby Cinema, RealD® 3D and more.
+              - link "Learn More" [ref=e188] [cursor=pointer]:
+                - /url: /amcstubs/alist?rel=alist_loy_promo
+          - generic [ref=e189]:
+            - generic [ref=e190]:
+              - paragraph [ref=e191]: Starting at
+              - paragraph [ref=e192]:
+                - generic [ref=e193]:
+                  - text: $19.99
+                  - generic [ref=e194]: +tax/month
+            - link "Upgrade" [ref=e196] [cursor=pointer]:
+              - /url: /sign-up/a-list?rel=alist_loy_promo
+      - generic [ref=e198]:
+        - img
+        - generic [ref=e199]:
+          - heading "Earn a Free Membership Upgrade" [level=1] [ref=e200]
+          - paragraph [ref=e201]: Visit us 8 times or earn 5,000 points this year to unlock enhanced perks like earning points 2x faster, and more.
+        - generic [ref=e202]:
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - img [ref=e205]
+              - img "progress art" [ref=e207]
+            - paragraph [ref=e209]:
+              - generic [ref=e210]: "0"
+              - generic [ref=e211]: visits made in 2025
+              - generic [ref=e212]: 8 more visits to go!
+          - generic [ref=e213]: or
+          - generic [ref=e214]:
+            - generic [ref=e215]:
+              - img [ref=e216]
+              - img "progress art" [ref=e218]
+            - paragraph [ref=e220]:
+              - generic [ref=e221]: "0"
+              - generic [ref=e222]: points earned in 2025
+              - generic [ref=e223]: 5,000 points to go!
+        - link "Compare Perks" [ref=e224] [cursor=pointer]:
+          - /url: /amcstubs
+          - text: Compare Perks
+          - img [ref=e225]
+  - contentinfo [ref=e227]:
+    - generic [ref=e231]:
+      - paragraph [ref=e232]:
+        - text: AMC Stubs members can earn points and redeem rewards on eligible purchases only. Exclusions apply. Visit our
+        - link "FAQs" [ref=e233] [cursor=pointer]:
+          - /url: /help
+        - text: to see qualifying transactions for points earn and rewards.
+      - paragraph [ref=e234]: Priority Lanes available at participating locations only.
+      - paragraph [ref=e235]:
+        - text: Discount applies to full-price tickets for Tuesday showtimes only and varies by location. Surcharges for premium formats and special events. Exclusions apply. Visit
+        - link "amcstubs.com/terms-and-conditions" [ref=e236] [cursor=pointer]:
+          - /url: https://amcstubs.com/terms-and-conditions
+        - text: for applicable pricing by state and full program details.
+      - paragraph [ref=e237]: AMC Stubs members are eligible for one large popcorn refill on day of purchase only. Gourmet popcorn is excluded.
+      - paragraph [ref=e238]:
+        - text: AMC Stubs membership and benefits valid at participating locations only. Pricing and benefits are subject to change. For a full list of applicable terms and conditions visit
+        - link "amcstubs.com/terms-and-conditions" [ref=e239] [cursor=pointer]:
+          - /url: https://amcstubs.com/terms-and-conditions
+        - text: .
+      - paragraph [ref=e240]:
+        - text: AMC Stubs A-List membership terms and benefits are subject to change. Valid at participating AMC Theatres locations only. Monthly recurring charge until cancellation. Check individual showtimes for details. Exclusions may apply. Visit
+        - link "amcstubs.com/terms-and-conditions" [ref=e241] [cursor=pointer]:
+          - /url: https://amcstubs.com/terms-and-conditions
+        - text: for an overview of benefits and complete list of applicable terms and conditions.
+  - contentinfo "Sitewide Footer" [ref=e242]:
+    - generic [ref=e243]:
+      - link "AMC Facebook" [ref=e245] [cursor=pointer]:
+        - /url: https://www.facebook.com/amctheatres
+        - img "Facebook" [ref=e246]
+      - link "AMC Instagram" [ref=e250] [cursor=pointer]:
+        - /url: https://www.instagram.com/amctheatres
+        - img "Instagram" [ref=e251]
+      - link "AMC Twitter" [ref=e257] [cursor=pointer]:
+        - /url: https://x.com/amctheatres
+        - img "X" [ref=e258]
+      - link "AMC Tiktok" [ref=e262] [cursor=pointer]:
+        - /url: https://www.tiktok.com/@amctheatres
+        - img "Tiktok" [ref=e263]
+      - link "AMC Youtube" [ref=e267] [cursor=pointer]:
+        - /url: https://www.youtube.com/user/amctheatres
+        - img "Youtube" [ref=e268]
+    - navigation "Sitewide" [ref=e271]:
+      - generic [ref=e272]:
+        - text: Our Company
+        - list [ref=e273]:
+          - listitem [ref=e274]:
+            - link "Our Brands" [ref=e275] [cursor=pointer]:
+              - /url: /our-brands
+          - listitem [ref=e276]:
+            - link "Contact Us" [ref=e277] [cursor=pointer]:
+              - /url: /help
+          - listitem [ref=e278]:
+            - link "FAQs" [ref=e279] [cursor=pointer]:
+              - /url: /help
+          - listitem [ref=e280]:
+            - link "Corporate Information" [ref=e281] [cursor=pointer]:
+              - /url: /corporate
+          - listitem [ref=e282]:
+            - link "AMC Investor Connect" [ref=e283] [cursor=pointer]:
+              - /url: /stockholders
+          - listitem [ref=e284]:
+            - link "Investor Relations" [ref=e285] [cursor=pointer]:
+              - /url: https://investor.amctheatres.com/
+          - listitem [ref=e286]:
+            - link "Media Center" [ref=e287] [cursor=pointer]:
+              - /url: /corporate/media-center
+          - listitem [ref=e288]:
+            - link "Careers" [ref=e289] [cursor=pointer]:
+              - /url: /careers
+          - listitem [ref=e290]:
+            - link "Associate Portal" [ref=e291] [cursor=pointer]:
+              - /url: /careers/payroll-data
+          - listitem [ref=e292]:
+            - link "Vulnerability Reporting" [ref=e293] [cursor=pointer]:
+              - /url: /vulnerability-reporting
+          - listitem [ref=e294]:
+            - link "California Collection Notice" [ref=e295] [cursor=pointer]:
+              - /url: /privacy-policy/california-collection-notice
+          - listitem [ref=e296]:
+            - link "AMC Privacy Policy" [ref=e297] [cursor=pointer]:
+              - /url: /privacy-policy
+          - listitem [ref=e298]:
+            - link "AMC Terms of Use" [ref=e299] [cursor=pointer]:
+              - /url: /terms-and-conditions
+          - listitem [ref=e300]:
+            - link "AMC Stubs Terms & Conditions" [ref=e301] [cursor=pointer]:
+              - /url: /amcstubs/terms-and-conditions
+      - generic [ref=e302]:
+        - text: Movies
+        - list [ref=e303]:
+          - listitem [ref=e304]:
+            - link "Movies" [ref=e305] [cursor=pointer]:
+              - /url: /movies
+          - listitem [ref=e306]:
+            - link "Theatres" [ref=e307] [cursor=pointer]:
+              - /url: /theatres
+          - listitem [ref=e308]:
+            - link "Ratings Information" [ref=e309] [cursor=pointer]:
+              - /url: /ratings-information
+          - listitem [ref=e310]:
+            - link "IMAX at AMC" [ref=e311] [cursor=pointer]:
+              - /url: /imax
+          - listitem [ref=e312]:
+            - link "Dolby Cinema at AMC" [ref=e313] [cursor=pointer]:
+              - /url: /dolby
+          - listitem [ref=e314]:
+            - link "PRIME at AMC" [ref=e315] [cursor=pointer]:
+              - /url: /prime
+          - listitem [ref=e316]:
+            - link "RealD 3D" [ref=e317] [cursor=pointer]:
+              - /url: /reald-3d
+          - listitem [ref=e318]:
+            - link "XL at AMC" [ref=e319] [cursor=pointer]:
+              - /url: /xl-at-amc
+          - listitem [ref=e320]:
+            - link "Laser at AMC" [ref=e321] [cursor=pointer]:
+              - /url: /laser
+      - generic [ref=e322]:
+        - text: Programming
+        - list [ref=e323]:
+          - listitem [ref=e324]:
+            - link "Private Theatre Rentals" [ref=e325] [cursor=pointer]:
+              - /url: /rentals
+          - listitem [ref=e326]:
+            - link "AMC Artisan Films" [ref=e327] [cursor=pointer]:
+              - /url: /artisan-films
+          - listitem [ref=e328]:
+            - link "AMC Thrills & Chills" [ref=e329] [cursor=pointer]:
+              - /url: /thrills-and-chills
+          - listitem [ref=e330]:
+            - link "AMC Screen Unseen" [ref=e331] [cursor=pointer]:
+              - /url: /events/amc-screen-unseen
+          - listitem [ref=e332]:
+            - link "Fan Faves" [ref=e333] [cursor=pointer]:
+              - /url: /fan-faves
+          - listitem [ref=e334]:
+            - link "International Films" [ref=e335] [cursor=pointer]:
+              - /url: /programs/international-films
+          - listitem [ref=e336]:
+            - link "Film Festivals" [ref=e337] [cursor=pointer]:
+              - /url: /programs/film-festivals
+          - listitem [ref=e338]:
+            - link "Special Events" [ref=e339] [cursor=pointer]:
+              - /url: /special-events
+          - listitem [ref=e340]:
+            - link "Fathom Entertainment" [ref=e341] [cursor=pointer]:
+              - /url: /fathom
+          - listitem [ref=e342]:
+            - link "The Metropolitan Opera" [ref=e343] [cursor=pointer]:
+              - /url: /programs/the-met
+          - listitem [ref=e344]:
+            - link "Sensory Friendly Films" [ref=e345] [cursor=pointer]:
+              - /url: /programs/sensory-friendly-films
+          - listitem [ref=e346]:
+            - link "Groups & Events" [ref=e347] [cursor=pointer]:
+              - /url: /groups-and-events
+      - generic [ref=e348]:
+        - text: More
+        - list [ref=e349]:
+          - listitem [ref=e350]:
+            - link "AMC Stubs" [ref=e351] [cursor=pointer]:
+              - /url: /amcstubs
+          - listitem [ref=e352]:
+            - link "Offers & Promotions" [ref=e353] [cursor=pointer]:
+              - /url: /offers
+          - listitem [ref=e354]:
+            - link "Gift Cards" [ref=e355] [cursor=pointer]:
+              - /url: /gift-cards
+          - listitem [ref=e356]:
+            - link "Movie Merchandise" [ref=e357] [cursor=pointer]:
+              - /url: https://amctheatresshop.com?utm_medium=website&utm_source=amc&utm_campaign=merchandise&utm_term=footer&utm_uid=moviemerch
+          - listitem [ref=e358]:
+            - link "AMC Merchandise" [ref=e359] [cursor=pointer]:
+              - /url: https://amctheatresshop.com/collections/amc-theatres-merchandise?utm_medium=website&utm_source=amc&utm_campaign=merchandise&utm_term=footer&utm_uid=amcmerch
+          - listitem [ref=e360]:
+            - link "NFTs from AMC" [ref=e361] [cursor=pointer]:
+              - /url: /nft
+          - listitem [ref=e362]:
+            - link "Mobile App" [ref=e363] [cursor=pointer]:
+              - /url: /mobile/app
+          - listitem [ref=e364]:
+            - link "AMC Scene" [ref=e365] [cursor=pointer]:
+              - /url: /amc-scene
+          - listitem [ref=e366]:
+            - link "American Film Institute" [ref=e367] [cursor=pointer]:
+              - /url: /american-film-institute/ten-top-ten
+          - listitem [ref=e368]:
+            - link "Assistive Moviegoing" [ref=e369] [cursor=pointer]:
+              - /url: /assistive-moviegoing
+          - listitem [ref=e370]:
+            - link "Photosensitivity Notice" [ref=e371] [cursor=pointer]:
+              - /url: /photosensitivities
+          - listitem [ref=e372]:
+            - button "Request Refund" [ref=e373] [cursor=pointer]
+          - listitem [ref=e374]:
+            - link "Business Clients" [ref=e375] [cursor=pointer]:
+              - /url: /business
+    - generic [ref=e376]:
+      - generic [ref=e377]:
+        - generic [ref=e378]: © 2025 AMC Theatres
+        - link "Our Brands" [ref=e380] [cursor=pointer]:
+          - /url: /our-brands
+          - img [ref=e381]
+      - generic [ref=e384]:
+        - generic [ref=e385]:
+          - text: This site is protected by reCAPTCHA and the Google
+          - link "Privacy Policy" [ref=e386] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy
+          - text: and
+          - link "Terms of Service" [ref=e387] [cursor=pointer]:
+            - /url: https://policies.google.com/terms
+        - link "Your Privacy Choices" [ref=e388] [cursor=pointer]:
+          - /url: /your-privacy-choices
+          - generic [ref=e389]: Your Privacy Choices
+          - img [ref=e390]
+  - region "Notifications (F8)":
+    - list
+  - alert [ref=e395]
+```
